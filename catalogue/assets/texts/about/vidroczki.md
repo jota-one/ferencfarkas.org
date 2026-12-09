@@ -21,22 +21,15 @@ menu:
 > “String Quartet in C sharp minor” in a small concert hall. To appeal to this huge audience, the show 
 > must be entertaining and the music pleasant.
 
-{{% row %}}
-{{% column %}}
-
 > The opera relates the adventures and death of Vidróczki, a kind-hearted bandit who lived in the 19th 
 > century in the Mátra Mountains. I had particular pleasure in setting to music a scene where a wedding 
 > and a funeral take place simultaneously.
 > {{< author name="Ferenc Farkas" >}}
 
-{{% /column %}}
-{{% /row %}}
-{{% /section %}}
-{{% section invert %}}
-## The plot
-
 {{% row %}}
 {{% column %}}
+
+The plot
 
 1850 – Having taken refuge in the Mátra forest to escape the recruiters of the Austrian emperor Franz Joseph, [Márton Vidróczki](https://www.google.com/search?q=hongrie+1849&rlz=1C1GCEA_enCH1184CH1184&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&mstk=AUtExfBe--LDJfJO-1_oyki0cC_SklWa5i0yAzY9b6DYmQCc9SIsllt7po2CLBBzLTlWCCZAmKPi6-fQmb_tgT2d0q5o2SyUjTXCuvR-wGgSZwZASzW-g6xviEmGSIRgKwhtwiOYVosv3dFF_dLVjcNTxgz-pwI_XB57Or-fWXMzoh1lTrAP6ypv5O9Ywqq_GMz4P4lsgjG7kxhRLqnw3KnBt-iGJ8rAcxzE_iURbwNMFwBnBVSb3p1Wq55ShQ&csuir=1&udm=50&mtid=5FcZa9AqzreL6A-LsL6ADg) and his gang of outlaw ambush the Austrian captain von Huntsch and strip him of his uniform. The captain arrives at Harkányi Castle, dressed in rags. His fiancée, Erzsébet von Harkányi, is dismayed. Wishing to meet the renowned Vidróczki, she asks her servant, Anna, to take her to the bandits' tavern in the Mátra forest.
 
