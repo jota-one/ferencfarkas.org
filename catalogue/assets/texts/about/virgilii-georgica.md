@@ -24,7 +24,6 @@ menu:
 > I chose to set the 2000-year-old Latin text to music, rather than its French translation which, while making it easier to understand, fails to capture the poetic charm of the original work.
 > {{< author name="Ferenc Farkas" >}}
 
-
 {{< catalogue work-id="virgilii-georgica" >}}
 
 {{% /column %}}
