@@ -22,11 +22,6 @@ menu:
 > music from Ruthenia - the Carpathian Ukrain - and also from Béla Bartók's unpublished collected material. 
 >
 > {{< author name="Ferenc Farkas" >}}
-> 
-
-{{% /column %}}
-{{% column %}}
-
 
 {{< catalogue work-id="zwei-ungarische-taenze" >}}
 

@@ -26,12 +26,12 @@ menu:
 > and a funeral take place simultaneously.
 > {{< author name="Ferenc Farkas" >}}
 
-{{% row %}}
-{{% column %}}
-
 The plot
 
 1850 – Having taken refuge in the Mátra forest to escape the recruiters of the Austrian emperor Franz Joseph, [Márton Vidróczki](https://www.google.com/search?q=hongrie+1849&rlz=1C1GCEA_enCH1184CH1184&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&mstk=AUtExfBe--LDJfJO-1_oyki0cC_SklWa5i0yAzY9b6DYmQCc9SIsllt7po2CLBBzLTlWCCZAmKPi6-fQmb_tgT2d0q5o2SyUjTXCuvR-wGgSZwZASzW-g6xviEmGSIRgKwhtwiOYVosv3dFF_dLVjcNTxgz-pwI_XB57Or-fWXMzoh1lTrAP6ypv5O9Ywqq_GMz4P4lsgjG7kxhRLqnw3KnBt-iGJ8rAcxzE_iURbwNMFwBnBVSb3p1Wq55ShQ&csuir=1&udm=50&mtid=5FcZa9AqzreL6A-LsL6ADg) and his gang of outlaw ambush the Austrian captain von Huntsch and strip him of his uniform. The captain arrives at Harkányi Castle, dressed in rags. His fiancée, Erzsébet von Harkányi, is dismayed. Wishing to meet the renowned Vidróczki, she asks her servant, Anna, to take her to the bandits' tavern in the Mátra forest.
+
+{{% row %}}
+{{% column %}}
 
 Füzes, an outlaw, has killed a woman and her child. In retaliation, Vidróczki challenges him to a duel and kills him, then covers the corpse with his own cloak and hat. Anna and Erzsébet arrive at the tavern. Spurning Erzsébet’s advances, Vidróczki declares his love for Anna. Furious, Erzsébet has Anna locked away in the cellars of her castle. Captain Marsó arrives at the scene with his troop. Upon seeing the corpse lying there, he believes he recognizes the man he has been hunting for a long time. Esther, Vidróczki’s mother, swears that it is indeed her son. In reality, however, her son—wearing the uniform stolen from Captain von Huntsch—has been spotted fighting to reclaim a herd of livestock that had been requisitioned by soldiers. Esther has therefore lied; Marsó ties her to his horse and takes her off to prison. To secure her release, Vidróczki surrenders to Marsó, but he subsequently manages to escape.
 
