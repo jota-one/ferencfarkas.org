@@ -1,6 +1,6 @@
 category: lieder
 composition_date: 1946
-date: 2026-12-16T12:47:15.342Z
+date: 2026-12-16T13:27:24.496Z
 description: Cycle of 5 troubadour songs for voice and guitar
 duration: 330
 id: cinque-canzoni-dei-trovatori
@@ -12,7 +12,6 @@ movements:
   - title: Fort m'enoia
 publications:
   - publisher_id: berben
-rework_of: oet-francia-trubadur-dallam
 texts:
   fr: in old French
 title:
