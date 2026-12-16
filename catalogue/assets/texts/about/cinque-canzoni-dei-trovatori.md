@@ -17,6 +17,9 @@ menu:
 > I initially composed a piano accompaniment, and, upon seeing the result, I transcribed it for guitar. I showed these songs to my friend, the great Hungarian poet Sándor Weöres, who, like me, lived in Székesfehérvár for a time after the war. He was the one who wrote the Hungarian text. 
 > {{< author name="Ferenc Farkas" >}}
 
+{{% /column %}}
+{{% column %}}
+
 
 {{< catalogue work-id="cinque-canzoni-dei-trovatori" >}}
 
