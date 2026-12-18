@@ -1,8 +1,8 @@
 category: cantata_oratorio
 composition_date: 1970
-date: 2023-12-30T17:21:29.050Z
+date: 2026-12-17T17:02:15.438Z
 description: Christmas cantata for narrator, mixed (or children’s) choir, organ
-  and 5 instruments
+  and 6 instruments
 duration: 1260
 id: ein-krippenspiel-aus-koeroeshegy
 movements:
@@ -22,7 +22,7 @@ movements:
   - title: Postludium
 publications:
   - publisher_id: carus
-setting: fl., fg., tr., vl., vla, vlc.
+setting: fl., fg., tr., vl., vla, vlc.- organ
 texts:
   hu: in Hungarian
   de: German translated by Ferenc Farkas
