@@ -22,7 +22,7 @@ menu:
 {{% /column %}}
 {{% column %}}
 
-> The poem set to music in the third movement—“O sage Dichter, was Du tust? Ich rühme… Woher dein Recht in jeglichem Kostüme, in jeder Maske wahr zu sein? Ich rühme…” (O, tell us, poet, what you do? I praise… What right have you, through every phase, in every mask, to remain true? I praise…)—resonates as an artistic credo for Ferenc Farkas, who composed in every style and for every instrument. “Ich rühme” (I praise): moving from one role or aesthetic to another is not an imposture as long as one remains true to what one feels.  
+> The poem set to music in the third movement “O sage Dichter, was Du tust? Ich rühme… Woher dein Recht in jeglichem Kostüme, in jeder Maske wahr zu sein? Ich rühme…” (O, tell us, poet, what you do? I praise… What right have you, through every phase, in every mask, to remain true? I praise…) resonates as an artistic credo for Ferenc Farkas, who composed in every style and for every instrument. “Ich rühme” (I praise): moving from one role or aesthetic to another is not an imposture as long as one remains true to what one feels.  
 >
 > Finally, the incessant dynamism that animates the fourth piece "Wir sind die Treibenden" (We are the driving force) gives way to the harmonic immobility of death.
 > {{< author name="Eniko Gyenge" >}}
