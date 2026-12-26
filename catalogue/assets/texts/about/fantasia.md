@@ -28,8 +28,9 @@ menu:
 {{% /column %}}
 {{% column %}}
 
+In 2026, the YouTube creator & arranger [Darrel Hoffman](https://www.youtube.com/@Darrel_Hoffman), produced a synthesized version of the «Fantasia for piano and orchestra». 
 
-{{< catalogue work-id="fantasia" >}}
+{{< catalogue work-id="fantasia-for-piano-and-orchestra" >}}
 
 {{% /column %}}
 {{% /row %}}
