@@ -1,18 +1,18 @@
 category: cantata_oratorio
 composition_date: 1985
-date: 2023-12-30T17:21:32.731Z
+date: 2026-12-29T16:02:22.885Z
 description: Cantata for tenor solo, mixed choir and orchestra
 duration: 1020
 id: omaggio-a-pessoa
 movements:
-  - title: As ilhas afortunadas / A boldogok földje
-  - title: Ja sobre a fronte / Már ősz a hajdan
-  - title: Abdicaçao / Lemondás
-  - title: Viajar ! / Visz az út !
-  - title: Nao é ainda / Nincs végleg itt
-  - title: Tao cedo passa / Oly hamar múlik
-  - title: E talvez / Ki tudja
-  - title: Cada um cumpre / Azt az életet
+  - title: Fernando Pessoa - As ilhas afortunadas / A boldogok földje
+  - title: Ricardo Reis - Ja sobre a fronte / Már ősz a hajdan
+  - title: Fernando Pessoa - Abdicaçao / Lemondás
+  - title: Fernando Pessoa - Viajar ! / Visz az út !
+  - title: Fernando Pessoa - Nao é ainda / Nincs végleg itt
+  - title: Ricardo Reis - Tao ce do passa / Oly hamar múlik
+  - title: Alberto Caeiro - E talvez / Ki tudja
+  - title: Ricardo Reis - Cada um cumpre / Azt az életet
 publications:
   - publisher_id: emb
 setting: 3 (III=picc.), 3 (III=c.i.), 3 (III=cl.b.), 2 (cfg.) – 4, 3, 3, 1 –
