@@ -1,14 +1,14 @@
 category: lieder
 composition_date: 1985
-date: 2026-06-14T12:18:10.318Z
+date: 2026-12-29T16:10:14.079Z
 description: 4 songs for voice and piano
 duration: 380
 id: omaggio-a-pessoa-for-voice-and-piano
 movements:
-  - title: As ilhas afortunadas
-  - title: Já sobre a fronte
-  - title: Viajar
-  - title: E talvez
+  - title: Fernando Pessoa - As ilhas afortunadas
+  - title: Ricardo Reis - Ja sobre a fronte
+  - title: Fernando Pessoa - Viajar
+  - title: Alberto Caeiro - E talvez
 publications:
   - publisher_id: afp
 rework_of: omaggio-a-pessoa
