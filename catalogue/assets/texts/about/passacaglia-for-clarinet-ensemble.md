@@ -22,13 +22,14 @@ menu:
 > falls gradually to a gently end. 
 >
 > My "Passacaglia" comes back again in "Intrada, Passacaglia, Saltarello" for wind ensemble, that I 
-> dedicated in 1982 to Philharmonistes de Châteauroux and to his conductor János 
-> Kömives.
+> dedicated in 1982 to Philharmonistes de Châteauroux and to his conductor János Kömives.
 > {{< author name="Ferenc Farkas" >}}
-> 
+
 
 {{% /column %}}
 {{% column %}}
+
+We do not know when or for whom Ferenc Farkas wrote the version of the "Passacaglia" for 6 clarinets.
 
 
 {{< catalogue work-id="passacaglia-for-clarinet-ensemble" >}}
