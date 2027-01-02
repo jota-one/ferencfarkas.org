@@ -33,8 +33,9 @@ menu:
 > Overture" (Szimfonikus nyitany). The second movement remained as it was under the name "Elegia" and I reworked the third 
 > movement which became my "Scherzo sinfonico". This "unfinished" symphony was my only attempt in this genre.
 > {{< author name="Ferenc Farkas" >}}
-
-Ferenc Farkas’ unique Symphony was recorded on CD for the first time in its entirety in 2025.
+>
+> After my father's death, I discovered the manuscript of the last movement of his symphony in his desk drawer. Thanks to my friend, the conductor Gábor Takács-Nagy, the «Symphony» was performed in its entirety for the first time at a concert in Budapest in 2021, and was subsequently recorded on CD in 2025.
+> {{< author name="András Farkas" >}}
 
 {{< catalogue work-id="symphony" >}}
 
